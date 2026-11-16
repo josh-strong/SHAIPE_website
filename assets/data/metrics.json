@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-10",
+  "updated_at": "2026-11-16",
   "totals": {
     "publications": 2,
-    "citations": 19,
+    "citations": 20,
     "open_access": 2
   },
   "publications": [
@@ -19,7 +19,7 @@
       "title": "An examiner-conditioned AI second marker for VR OSCEs",
       "year": 2026,
       "open_access": true,
-      "citations": 0,
+      "citations": 1,
       "source": "openalex"
     },
     {
@@ -35,7 +35,7 @@
       "open_access": true,
       "min_citations": 19,
       "citations": 19,
-      "source": "google_scholar"
+      "source": "openalex"
     }
   ]
 }
