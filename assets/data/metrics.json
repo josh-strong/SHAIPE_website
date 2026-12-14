@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-14",
   "totals": {
     "publications": 2,
-    "citations": 31,
+    "citations": 32,
     "open_access": 2
   },
   "publications": [
@@ -34,7 +34,7 @@
       "year": 2026,
       "open_access": true,
       "min_citations": 19,
-      "citations": 30,
+      "citations": 31,
       "source": "openalex"
     }
   ]
